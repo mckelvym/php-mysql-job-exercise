@@ -8,7 +8,7 @@ function reset_inputs (thisform)
 {
 	// reset inputs
 	// http://webcheatsheet.com/javascript/form_validation.php
-	for each (elem in thisform.elements)
+	foreach (elem in thisform.elements)
 	{
 		if (elem.type == "text" || elem.type == "select-one" || elem.type == "select-multiple")
 		{
