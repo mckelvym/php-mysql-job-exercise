@@ -14,18 +14,18 @@ CREATE TABLE degrees (
 ) ENGINE = INNODB;
 
 CREATE TABLE person (
-       firstname varchar(300),
-       lastname varchar(300),
-       nickname varchar(300),
+       firstname varchar(100),
+       lastname varchar(100),
+       nickname varchar(100),
        degree varchar(50),
        primary key (firstname, lastname, nickname),
-       foreign key (degree) references degrees(type)
+       foreign key (degree) references degrees (type)
 ) ENGINE = INNODB;
 
 CREATE TABLE favorite_colors (
-       firstname varchar(300),
-       lastname varchar(300),
-       nickname varchar(300),
+       firstname varchar(100),
+       lastname varchar(100),
+       nickname varchar(100),
        color varchar(50),
        primary key (firstname, lastname, nickname, color),
        foreign key (firstname, lastname, nickname) references person(firstname, lastname, nickname),
